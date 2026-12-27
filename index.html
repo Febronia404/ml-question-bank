@@ -888,6 +888,7 @@ new MutationObserver(() => {
   nav.style.display = document.querySelector("section[data-sec]") ? "" : "none";
 }).observe(document.body, {childList:true, subtree:true});
 
+try{ renderHome(); }catch(e){ document.getElementById("app").innerHTML = '<div class="panel"><span class="dd">The bank could not open your saved answers on this load. Reload the page.</span></div>'; }
 </script>
 <script>
 (function(){
