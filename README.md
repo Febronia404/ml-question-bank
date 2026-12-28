@@ -1,7 +1,7 @@
 # Machine Learning — the whole bank (RON)
 
-Every ML question that exists in one place: **1,873 questions**, organised by the eight course
-lectures and, separately, by where each question came from. 230 of them are true/false.
+Every ML question that exists in one place: **1,883 questions**, organised by the eight course
+lectures and, separately, by where each question came from. 239 of them are true/false.
 
 ## Where the questions come from
 
@@ -21,6 +21,7 @@ lectures and, separately, by where each question came from. 230 of them are true
 | Exam Platform - 100 MCQ | 100 |
 | Exam Platform - 50 MCQ | 50 |
 | Midterm (ML) | 11 |
+| Midterm بايو | 10 |
 | Oral exam 2022 | 11 |
 | Quiz 2 - Introduction to ML | 10 |
 | Quiz - lecture 4 | 8 |
@@ -40,8 +41,7 @@ lectures and, separately, by where each question came from. 230 of them are true
 | Sanfoundry (public site) | 15 |
 
 Duplicates were dropped: a question that repeats one already in the bank is not added twice,
-whichever file it came from. The 28 Dec batch added 618 questions and skipped 200 that were
-already here or could not stand on their own.
+whichever file it came from. The 28 Dec batch added 628 questions and skipped 207 duplicates or unusable items.
 
 ## By lecture
 
@@ -56,7 +56,7 @@ already here or could not stand on their own.
 | 7 | Decision trees, random forest and ensembles | 34 |
 | 8 | Classification algorithms and hierarchical clustering | 29 |
 
-**1493 questions are not tied to a lecture.** They come from whole-paper sources (the 300-question
+**1503 questions are not tied to a lecture.** They come from whole-paper sources (the 300-question
 exams, the final question bank, the platform banks, the midterms, the oral and practical exams)
 which do not say which lecture each question belongs to. They stay in their own banks, and each one
 says "Not from a lecture" instead of being guessed into a lecture.
@@ -71,6 +71,7 @@ says "Not from a lecture" instead of being guessed into a lecture.
 | Oral exam + answer sheet | 28 open questions, answered, in the Q&A bank |
 | ML practical exam + solutions | the 10 written practical questions, answered |
 | Quiz 1_2G (portal quiz) | 4 questions (the fifth was already here) |
+| Midterm بايو | 10 questions; 7 duplicates were already represented in the bank |
 | Her notes + the doctor's three focus points | 10 new questions: SVM as a minimisation problem, the sweet spot, overfitting learns noise |
 
 The three focus points the doctor asked about have their own bank, **The doctor's focus points**,
@@ -79,10 +80,6 @@ each answer with a full explanation. The SVM chain is there in order: maximising
 Those questions also show up under Lecture 5 (SVM) and Lecture 2 (validation and overfitting).
 
 ## Not added
-
-- **Midterm بايو**: the file name says it is the bio programme's midterm and she is in the general AI
-  programme, so it was left out. Its 17 questions are ML (matrices, gradient descent, PCA) with the
-  answers highlighted, and 13 of them are not in the bank. Say the word and it goes in.
 
 - **Notes_261228_172419.pdf**: her 43-page bilingual revision notes, not questions. They were used to
   write the focus-point answers, not added as a bank.
