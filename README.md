@@ -1,6 +1,6 @@
 # Machine Learning — the whole bank (RON)
 
-Every ML question that exists in one place: **1,878 questions**, organised by the eight course
+Every ML question that exists in one place: **1,873 questions**, organised by the eight course
 lectures and, separately, by where each question came from. 230 of them are true/false.
 
 ## Where the questions come from
@@ -15,7 +15,7 @@ lectures and, separately, by where each question came from. 230 of them are true
 | Complete Revision Bank | 130 |
 | Missing Topics Practice | 119 |
 | Final exam (HTML version) | 26 |
-| MCQ Questions (web collection) | 42 |
+| MCQ Questions (web collection) | 37 |
 | Final Exam Question Bank (300) | 254 |
 | The doctor's focus points | 10 |
 | Exam Platform - 100 MCQ | 100 |
@@ -40,8 +40,8 @@ lectures and, separately, by where each question came from. 230 of them are true
 | Sanfoundry (public site) | 15 |
 
 Duplicates were dropped: a question that repeats one already in the bank is not added twice,
-whichever file it came from. The 28 Dec batch added 623 questions and skipped 195 that were
-already here.
+whichever file it came from. The 28 Dec batch added 618 questions and skipped 200 that were
+already here or could not stand on their own.
 
 ## By lecture
 
@@ -56,7 +56,7 @@ already here.
 | 7 | Decision trees, random forest and ensembles | 34 |
 | 8 | Classification algorithms and hierarchical clustering | 29 |
 
-**1498 questions are not tied to a lecture.** They come from whole-paper sources (the 300-question
+**1493 questions are not tied to a lecture.** They come from whole-paper sources (the 300-question
 exams, the final question bank, the platform banks, the midterms, the oral and practical exams)
 which do not say which lecture each question belongs to. They stay in their own banks, and each one
 says "Not from a lecture" instead of being guessed into a lecture.
@@ -67,7 +67,7 @@ says "Not from a lecture" instead of being guessed into a lecture.
 | --- | --- |
 | 300-question exam (PDF) | 275 questions, verbatim, with the answer key and its explanations |
 | Final Exam Question Bank (300) | 254 questions with the answer key |
-| MCQ Questions (66-page web collection) | 42 questions; the rest were already here, or their figure is missing from the text |
+| MCQ Questions (66-page web collection) | 37 questions; the rest were already here, or need a figure or the question before them to make sense |
 | Oral exam + answer sheet | 28 open questions, answered, in the Q&A bank |
 | ML practical exam + solutions | the 10 written practical questions, answered |
 | Quiz 1_2G (portal quiz) | 4 questions (the fifth was already here) |
