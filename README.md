@@ -17,6 +17,7 @@ lectures and, separately, by where each question came from. 230 of them are true
 | Final exam (HTML version) | 26 |
 | MCQ Questions (web collection) | 42 |
 | Final Exam Question Bank (300) | 254 |
+| The doctor's focus points | 10 |
 | Exam Platform - 100 MCQ | 100 |
 | Exam Platform - 50 MCQ | 50 |
 | Midterm (ML) | 11 |
@@ -36,7 +37,6 @@ lectures and, separately, by where each question came from. 230 of them are true
 | Written for you - Lecture 8 | 28 |
 | ML practical exam (written for you) | 10 |
 | Written for you - Confusion matrix and evaluation | 17 |
-| The doctor's focus points | 10 |
 | Sanfoundry (public site) | 15 |
 
 Duplicates were dropped: a question that repeats one already in the bank is not added twice,
@@ -73,20 +73,22 @@ says "Not from a lecture" instead of being guessed into a lecture.
 | Quiz 1_2G (portal quiz) | 4 questions (the fifth was already here) |
 | Her notes + the doctor's three focus points | 10 new questions: SVM as a minimisation problem, the sweet spot, overfitting learns noise |
 
-The three focus points the doctor asked about have their own bank ("The doctor's focus points"),
+The three focus points the doctor asked about have their own bank, **The doctor's focus points**,
 each answer with a full explanation. The SVM chain is there in order: maximising 2/‖w‖ is minimising
-‖w‖/2 → a quadratic function under linear constraints → a quadratic programming problem.
+‖w‖/2, then a quadratic function under linear constraints, which is a quadratic programming problem.
+Those questions also show up under Lecture 5 (SVM) and Lecture 2 (validation and overfitting).
 
 ## Not added
 
-- **Midterm بايو**: the file name says it is the bio programme's midterm, and she is in the general AI
-  programme, so it was left out. Its questions are ML (matrices, gradient descent, PCA) and 13 of the 17
-  are not in the bank; say the word and it goes in.
+- **Midterm بايو**: the file name says it is the bio programme's midterm and she is in the general AI
+  programme, so it was left out. Its 17 questions are ML (matrices, gradient descent, PCA) with the
+  answers highlighted, and 13 of them are not in the bank. Say the word and it goes in.
 
 - **Notes_261228_172419.pdf**: her 43-page bilingual revision notes, not questions. They were used to
   write the focus-point answers, not added as a bank.
 
-- The bio midterm and the two midterm files repeat each other; anything already in the bank stayed once.
+- **The two midterm files** repeat questions already in the bank (60 of them are the "ML MCQ bank (PDF)"
+  set, word for word), so nothing was added twice.
 
 ## How it behaves
 
